@@ -1,0 +1,32 @@
+{
+  "name": "hvacrescue",
+  "version": "1.0.0",
+  "description": "Plan HVAC repair visits: triage symptom, find slots, quote job, compare techs, build dispatch request, tuneup schedule.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://hvacrescue.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/hvacrescue-plugin",
+  "license": "MIT",
+  "keywords": [
+    "build",
+    "compare",
+    "dispatch",
+    "find",
+    "quote",
+    "request",
+    "schedule",
+    "slots",
+    "symptom",
+    "techs",
+    "triage",
+    "tuneup",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "HvacRescue",
+  "documentationUrl": "https://hvacrescue.magicteams.ai/",
+  "supportUrl": "https://hvacrescue.magicteams.ai/support",
+  "privacyPolicyUrl": "https://hvacrescue.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://hvacrescue.magicteams.ai/terms"
+}

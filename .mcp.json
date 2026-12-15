@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hvacrescue": {
+      "type": "http",
+      "url": "https://hvacrescue.magicteams.ai/mcp"
+    }
+  }
+}

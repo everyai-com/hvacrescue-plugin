@@ -1,0 +1,14 @@
+{
+  "name": "hvacrescue",
+  "description": "HvacRescue: Plan HVAC repair visits.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "hvacrescue",
+      "source": "./",
+      "description": "Plan HVAC repair visits: triage symptom, find slots, quote job, compare techs, build dispatch request, tuneup schedule."
+    }
+  ]
+}
