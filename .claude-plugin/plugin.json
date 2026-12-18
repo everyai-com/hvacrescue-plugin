@@ -1,6 +1,6 @@
 {
   "name": "hvacrescue",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan HVAC repair visits: triage symptom, find slots, quote job, compare techs, build dispatch request, tuneup schedule.",
   "author": {
     "name": "Magicteams AI"

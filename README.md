@@ -4,14 +4,8 @@ Plan HVAC repair visits. A Claude plugin by Magicteams AI that connects the Hvac
 
 Tools: Triage symptom, Find slots, Quote job, Compare techs, Build dispatch request, Tuneup schedule.
 
-- Website: https://hvacrescue.magicteams.ai/
-- Privacy: https://hvacrescue.magicteams.ai/privacy
-- Terms: https://hvacrescue.magicteams.ai/terms
-- Support: https://hvacrescue.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/hvacrescue-plugin
-/plugin install hvacrescue@hvacrescue
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
